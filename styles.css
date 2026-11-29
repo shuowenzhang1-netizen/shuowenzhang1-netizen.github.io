@@ -34,11 +34,11 @@ img { display: block; max-width: 100%; }
 
 .hero { min-height: 100svh; position: relative; display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(280px, .72fr) 180px; gap: clamp(24px, 4vw, 70px); align-items: center; padding: 128px clamp(24px, 4vw, 72px) 54px; }
 .hero-line { position: absolute; top: 96px; bottom: 54px; left: clamp(24px, 4vw, 72px); width: 1px; background: var(--line); }
-.hero-copy { padding-left: clamp(24px, 3.6vw, 62px); }
+.hero-copy { padding-left: clamp(24px, 3.6vw, 62px); container-type: inline-size; }
 .overline, .section-kicker, .project-meta { margin: 0; font: 300 10px var(--mono); letter-spacing: .11em; }
 .hero h1 { display: flex; gap: .01em; margin: clamp(28px, 4vw, 62px) 0 24px; font: 900 clamp(96px, 13.5vw, 210px)/.78 var(--serif); letter-spacing: -.12em; }
 .hero h1 span { display: inline-block; }
-.hero h1.hero-name-en { font-size: clamp(72px, 8.5vw, 132px); letter-spacing: -.08em; }
+.hero h1.hero-name-en { font-size: clamp(48px, 7vw, 110px); font-size: clamp(48px, 18cqi, 132px); letter-spacing: -.08em; }
 .hero-role { margin: 0 0 70px; font-size: clamp(16px, 1.4vw, 22px); letter-spacing: .1em; }
 .hero-statement { max-width: 780px; display: flex; flex-direction: column; padding-top: 22px; border-top: 1px solid var(--ink); font: 400 clamp(25px, 2.9vw, 45px)/1.35 var(--serif); }
 .hero-statement em { color: var(--gold); font-style: normal; }
@@ -194,7 +194,7 @@ footer { padding: 30px clamp(24px, 6vw, 108px); display: flex; justify-content: 
   .hero-line { top: 70px; left: 20px; bottom: 30px; }
   .hero-copy { padding-left: 22px; }.overline { font-size: 8px; line-height: 1.6; }
   .hero h1 { font-size: clamp(92px, 32vw, 130px); margin: 50px 0 24px; }
-  .hero h1.hero-name-en { font-size: clamp(56px, 17vw, 74px); letter-spacing: -.075em; }
+  .hero h1.hero-name-en { font-size: clamp(42px, 15vw, 74px); font-size: clamp(42px, 18cqi, 74px); letter-spacing: -.075em; }
   .hero-role { font-size: 13px; margin-bottom: 42px; }
   .hero-statement { font-size: 25px; }
   .portrait-wrap { width: 78%; align-self: flex-end; margin: 72px 0 80px; padding: 0; }
