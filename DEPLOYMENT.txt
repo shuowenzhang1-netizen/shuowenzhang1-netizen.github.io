@@ -1,0 +1,22 @@
+张硕文中英文个人简历网站：可独立托管版
+
+本目录是完整静态网站，无需 Node.js、数据库或本机常驻服务。
+主页：index.html
+英文版：en/index.html
+字体与高清照片均保存在 assets 中，页面不再请求 Google Fonts。
+JavaScript 未执行时仍可阅读全部简历内容。
+
+建议长期托管：在自己的 GitHub 账号下使用 GitHub Pages。
+目标账号：shuowenzhang1-netizen
+拟用仓库：shuowenzhang1-netizen.github.io
+拟用地址：https://shuowenzhang1-netizen.github.io/
+注意：上述地址在部署成功前只是拟用地址，不代表已经上线。
+
+上传本目录全部网站文件（含 assets、en 和 .nojekyll）。
+在仓库 Settings > Pages 中选择 main 分支、根目录，保存后等待构建完成。
+也可将本目录原样部署到 Cloudflare Pages、其他静态托管或自己的服务器。
+
+GitHub Pages 等托管服务不依赖电脑开机，但没有平台承诺永久可用。
+需要维护账号；使用自有域名时需要续费域名；不同网络仍可能有访问差异。
+保留本地完整备份，后续即使换平台也可以继续使用。
+本包不包含个人面试笔记、历史简历附件、账号凭据或 Sites 配置。
